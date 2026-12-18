@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey folks, I'm JoshuaLivingstonHub
 
-<!--
-**JoshuaLivingstonHub/JoshuaLivingstonHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student. Making bits behave.
 
-Here are some ideas to get you started:
+**Toolbox:** Python & Flask, Haskell, Python, Go & Rust, Python & pandas, Swift & iOS, Kotlin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Big on drones. Happiest with a coffee and a blank page.
+
+**About me:** CS student · Python.
+
+**Spoken languages:** Learning Mandarin & Hindi
+
+**What I'm up to:** Exploring performance; Learning Dart and JavaScript.
